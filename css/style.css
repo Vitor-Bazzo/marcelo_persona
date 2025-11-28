@@ -1,0 +1,297 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Arial Black', 'Arial Bold', sans-serif;
+    background-color: #0a0a0a; /* Fundo Preto Profundo */
+    color: #e0e0e0; /* Texto cinza claro */
+    line-height: 1.6;
+}
+
+/* --- ESTILOS DO HERO (PARALLAX) --- */
+.hero-parallax {
+    /* Substitua pela sua imagem na pasta img/ */
+    background-image: url('https://wallpaperset.com/w/full/c/c/1/189633.jpg');
+    
+    /* Configuração Essencial do Parallax */
+    height: 100vh;
+    background-attachment: fixed;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    
+    /* Flexbox para centralizar */
+    display: flex;
+    align-items: center;
+    padding-left: 10%;
+    position: relative;
+}
+
+/* Máscara escura para o texto aparecer bem */
+.overlay {
+    position: absolute;
+    top: 0; left: 0; width: 100%; height: 100%;
+    background: rgba(0, 0, 0, 0.6);
+    z-index: 1;
+}
+
+.hero-content {
+    position: relative;
+    z-index: 2; /* Fica acima da máscara */
+    max-width: 600px;
+}
+
+.destaque-topo {
+    color: #c90000; /* Vermelho Sangue */
+    letter-spacing: 3px;
+    font-size: 0.9rem;
+    margin-bottom: 10px;
+}
+
+.hero-content h1 {
+    font-size: 3.5rem;
+    text-transform: uppercase;
+    line-height: 1.1;
+    margin-bottom: 20px;
+    color: white;
+}
+
+.hero-content span {
+    color: #c90000; /* Destaque vermelho no título */
+}
+
+.descricao {
+    font-family: 'Arial', sans-serif;
+    margin-bottom: 30px;
+    font-size: 1.1rem;
+    color: #ccc;
+}
+
+/* --- BOTÕES --- */
+.btn {
+    display: inline-block;
+    padding: 15px 40px;
+    background-color: #c90000;
+    color: white;
+    text-decoration: none;
+    text-transform: uppercase;
+    border-radius: 4px;
+    transition: 0.3s;
+    font-family: sans-serif;
+    font-weight: bold;
+}
+
+.btn:hover {
+    background-color: #ff0000;
+    transform: scale(1.05);
+}
+
+/* --- SEÇÃO SERVIÇOS --- */
+.secao-servicos {
+    padding: 100px 20px;
+    text-align: center;
+}
+
+.titulo-secao {
+    font-size: 2.5rem;
+    margin-bottom: 60px;
+    color: white;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+}
+
+.titulo-secao::after {
+    content: '';
+    display: block;
+    width: 60px;
+    height: 4px;
+    background-color: #c90000;
+    margin: 10px auto 0;
+}
+
+.alinhado-esq::after { margin: 10px 0 0 0; } /* Ajuste para alinhamento a esquerda */
+
+/* GRID DE CARDS */
+.cards-container {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    flex-wrap: wrap;
+}
+
+.card {
+    background: #151515;
+    border: 1px solid #333;
+    padding: 40px 30px;
+    width: 350px;
+    text-align: left;
+    transition: 0.3s;
+    display: flex;
+    flex-direction: column;
+}
+
+.card:hover {
+    transform: translateY(-10px);
+    border-color: #c90000;
+}
+
+.card h3 {
+    font-size: 1.5rem;
+    margin-bottom: 10px;
+    color: white;
+}
+
+.card-desc {
+    font-family: sans-serif;
+    font-size: 0.9rem;
+    color: #888;
+    margin-bottom: 20px;
+    min-height: 40px;
+}
+
+.card ul {
+    list-style: none;
+    margin-bottom: 30px;
+    flex-grow: 1;
+}
+
+.card li {
+    font-family: sans-serif;
+    margin-bottom: 12px;
+    color: #bbb;
+    font-size: 0.95rem;
+    display: flex;
+    align-items: center;
+}
+
+.card li::before {
+    content: '✓'; 
+    color: #c90000; 
+    font-weight: bold;
+    margin-right: 10px;
+}
+
+.btn-card {
+    text-align: center;
+    padding: 12px;
+    border: 1px solid #c90000;
+    color: white;
+    text-decoration: none;
+    text-transform: uppercase;
+    font-weight: bold;
+    font-family: sans-serif;
+    transition: 0.3s;
+}
+
+.btn-vermelho {
+    background-color: #c90000;
+}
+
+.btn-card:hover {
+    background-color: #fff;
+    color: #000;
+    border-color: #fff;
+}
+
+/* --- SEÇÃO SOBRE --- */
+.sobre {
+    display: flex;
+    flex-wrap: wrap;
+    background-color: #111;
+}
+
+.sobre-img {
+    flex: 1;
+    min-width: 300px;
+    min-height: 500px;
+    /* Imagem do Treinador */
+    background-image: url('https://images.unsplash.com/photo-1583454110551-21f2fa2afe61?auto=format&fit=crop&w=800&q=80');
+    background-size: cover;
+    background-position: center;
+}
+
+.sobre-texto {
+    flex: 1;
+    padding: 80px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-start;
+}
+
+.sobre-texto p {
+    font-family: sans-serif;
+    margin-bottom: 20px;
+    font-size: 1.1rem;
+    color: #bbb;
+}
+
+.link-texto {
+    color: #c90000;
+    text-decoration: none;
+    font-weight: bold;
+    margin-top: 10px;
+}
+
+footer {
+    text-align: center;
+    padding: 20px;
+    background-color: #050505;
+    color: #555;
+    font-size: 0.8rem;
+    font-family: sans-serif;
+}
+
+/* --- RESPONSIVIDADE (CELULAR) --- */
+@media (max-width: 768px) {
+    .hero-parallax { padding-left: 5%; background-position: center; }
+    .hero-content h1 { font-size: 2.2rem; }
+    .sobre-texto { padding: 40px 20px; }
+    .cards-container { flex-direction: column; align-items: center; }
+    .card { width: 100%; max-width: 400px; }
+}
+.audio-button {
+    background-color: #414141; /* Cor de fundo */
+    color: #fff; /* Cor do texto */
+    padding: 10px 20px; /* Espaçamento interno */
+    border: none; /* Sem borda */
+    border-radius: 5px; /* Cantos arredondados */
+    cursor: pointer; /* Muda o cursor para indicar que é clicável */
+  }
+  
+  /* Efeito ao passar o mouse (hover) */
+  .audio-button:hover {
+    background-color: #007bff; /* Cor de fundo ao passar o mouse */
+  }
+  
+  /* Exemplo com ícone (usando SVG) */
+  .audio-button svg {
+    width: 24px; /* Largura do ícone */
+    height: 24px; /* Altura do ícone */
+    fill: #fff; /* Cor do ícone */
+  }
+  
+  /* Estilo para um botão de replay */
+  .replay-button {
+    text-decoration: none;
+    display: inline-flex;
+    vertical-align: middle;
+    margin: 3px;
+  }
+  
+  .replay-button svg {
+    width: 40px;
+    height: 40px;
+  }
+  
+  .replay-button svg circle {
+    fill: #fff;
+    stroke: #414141;
+  }
+  
+  .replay-button svg path {
+    fill: #414141;
+  }
